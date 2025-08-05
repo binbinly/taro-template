@@ -1,0 +1,84 @@
+{
+  "compilerOptions": {
+    /* 基础选项 */
+    "target": "ES2020", // 使用更现代的 ES 版本
+    "module": "ESNext", // 使用 ESNext 模块系统
+    "lib": ["ES2020", "DOM", "DOM.Iterable"], // 包含必要的类型库
+    "moduleResolution": "node", // Node.js 模块解析策略
+    "resolveJsonModule": true, // 允许导入 JSON 文件
+    "allowSyntheticDefaultImports": true, // 允许合成默认导入
+    "esModuleInterop": true, // 启用 ES 模块互操作性
+    "allowJs": true, // 允许编译 JavaScript 文件
+    "checkJs": false, // 不检查 JavaScript 文件
+
+    /* JSX 配置 */
+    "jsx": "react-jsx", // React 17+ 新的 JSX 转换
+    "jsxImportSource": "react", // JSX 导入源
+
+    /* 类型检查 */
+    "strict": true, // 启用所有严格类型检查选项
+    "noImplicitAny": true, // 不允许隐式 any 类型
+    "strictNullChecks": true, // 严格的 null 检查
+    "strictFunctionTypes": true, // 严格的函数类型检查
+    "strictBindCallApply": true, // 严格的 bind/call/apply 检查
+    "strictPropertyInitialization": true, // 严格的属性初始化检查
+    "noImplicitReturns": true, // 不允许隐式返回
+    "noFallthroughCasesInSwitch": true, // 不允许 switch 语句的 fallthrough
+    "noUncheckedIndexedAccess": false, // 暂时关闭，避免过于严格
+    "noImplicitOverride": true, // 需要显式 override 关键字
+
+    /* 未使用代码检查 */
+    "noUnusedLocals": true, // 检查未使用的局部变量
+    "noUnusedParameters": true, // 检查未使用的参数
+    "exactOptionalPropertyTypes": false, // 暂时关闭，避免兼容性问题
+
+    /* 模块解析 */
+    "baseUrl": ".", // 基础路径
+    "paths": {
+      "@/*": ["src/*"], // 路径映射
+      "@/components/*": ["src/components/*"],
+      "@/pages/*": ["src/pages/*"],
+      "@/utils/*": ["src/utils/*"],
+      "@/assets/*": ["src/assets/*"],
+      "@/types/*": ["types/*"]
+    },
+
+    /* 输出配置 */
+    "outDir": "lib", // 输出目录
+    "rootDir": ".", // 根目录
+    "removeComments": false, // 保留注释
+    "sourceMap": true, // 生成 source map
+    "declaration": false, // 不生成声明文件
+    "declarationMap": false, // 不生成声明文件的 source map
+
+    /* 高级选项 */
+    "skipLibCheck": true, // 跳过库文件的类型检查
+    "forceConsistentCasingInFileNames": true, // 强制文件名大小写一致
+    "preserveConstEnums": true, // 保留 const 枚举
+    "experimentalDecorators": true, // 启用装饰器
+    "emitDecoratorMetadata": true, // 发出装饰器元数据
+
+    /* 类型根目录 */
+    "typeRoots": ["node_modules/@types", "types"],
+    "types": ["node"]
+  },
+  "include": [
+    "src/**/*",
+    "types/**/*",
+    "config/**/*",
+    "__tests__/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "lib",
+    "coverage",
+    "**/*.min.js"
+  ],
+  "compileOnSave": false,
+  "ts-node": {
+    "compilerOptions": {
+      "module": "CommonJS"
+    }
+  }
+}
